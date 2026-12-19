@@ -20,7 +20,7 @@ LyraEuropa publishes shared, reusable .NET and Blazor building blocks, released 
 | [LyraEuropa.Mail](https://github.com/LyraEuropa/LyraEuropa.Mail) | SMTP sending with a typed result for every message, bounded retries, a connection test and a health check | [LyraEuropa.Mail](https://www.nuget.org/packages/LyraEuropa.Mail) |
 | [LyraEuropa.Documents](https://github.com/LyraEuropa/LyraEuropa.Documents) | Create, edit, convert and read Word, Excel, PDF, Markdown and CSV documents | [LyraEuropa.Documents](https://www.nuget.org/packages/LyraEuropa.Documents) |
 | [LyraEuropa.Installer](https://github.com/LyraEuropa/LyraEuropa.Installer) | Builds MSI packages and setup executables for desktop applications from a published folder and a JSON product description | [LyraEuropa.Installer](https://www.nuget.org/packages/LyraEuropa.Installer) |
-| [LyraEuropa.Diagnostics](https://github.com/LyraEuropa/LyraEuropa.Diagnostics) | A request performance page, an application logs page, bug reports and remote assistance for ASP.NET Core applications | not published yet |
+| [LyraEuropa.Diagnostics](https://github.com/LyraEuropa/LyraEuropa.Diagnostics) | A request performance page, an application logs page, bug reports and remote assistance for ASP.NET Core applications | [LyraEuropa.Diagnostics](https://www.nuget.org/packages/LyraEuropa.Diagnostics) |
 | [LyraEuropa.Blazor](https://github.com/LyraEuropa/LyraEuropa.Blazor) | Blazor UI components; this repository is not populated yet | not published yet |
 
 ## Applications
