@@ -21,7 +21,7 @@ LyraEuropa publishes shared, reusable .NET and Blazor building blocks, released 
 | [LyraEuropa.Documents](https://github.com/LyraEuropa/LyraEuropa.Documents) | Create, edit, convert and read Word, Excel, PDF, Markdown and CSV documents | [LyraEuropa.Documents](https://www.nuget.org/packages/LyraEuropa.Documents) |
 | [LyraEuropa.Installer](https://github.com/LyraEuropa/LyraEuropa.Installer) | Builds MSI packages and setup executables for desktop applications from a published folder and a JSON product description | [LyraEuropa.Installer](https://www.nuget.org/packages/LyraEuropa.Installer) |
 | [LyraEuropa.Diagnostics](https://github.com/LyraEuropa/LyraEuropa.Diagnostics) | A request performance page, an application logs page, bug reports and remote assistance for ASP.NET Core applications | not published yet |
-| [LyraEuropa.Blazor](https://github.com/LyraEuropa/LyraEuropa.Blazor) | Blazor UI components; this repository is not populated yet, the components are published meanwhile as [OmniEurope.Blazor](https://www.nuget.org/packages/OmniEurope.Blazor) | [OmniEurope.Blazor](https://www.nuget.org/packages/OmniEurope.Blazor) |
+| [LyraEuropa.Blazor](https://github.com/LyraEuropa/LyraEuropa.Blazor) | Blazor UI components; this repository is not populated yet | not published yet |
 
 ## Applications
 
