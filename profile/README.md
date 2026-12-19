@@ -1,24 +1,34 @@
+```text
+██╗  ██╗   ██╗██████╗  █████╗ ███████╗██╗   ██╗██████╗  ██████╗ ██████╗  █████╗
+██║  ╚██╗ ██╔╝██╔══██╗██╔══██╗██╔════╝██║   ██║██╔══██╗██╔═══██╗██╔══██╗██╔══██╗
+██║   ╚████╔╝ ██████╔╝███████║█████╗  ██║   ██║██████╔╝██║   ██║██████╔╝███████║
+██║    ╚██╔╝  ██╔══██╗██╔══██║██╔══╝  ██║   ██║██╔══██╗██║   ██║██╔═══╝ ██╔══██║
+███████╗██║   ██║  ██║██║  ██║███████╗╚██████╔╝██║  ██║╚██████╔╝██║     ██║  ██║
+╚══════╝╚═╝   ╚═╝  ╚═╝╚═╝  ╚═╝╚══════╝ ╚═════╝ ╚═╝  ╚═╝ ╚═════╝ ╚═╝     ╚═╝  ╚═╝
+    Blazor  ·  Identity  ·  Mail  ·  Documents  ·  Installer  ·  Diagnostics
+```
+
 # LyraEuropa
 
 LyraEuropa publishes shared, reusable .NET and Blazor building blocks, released as open-source packages under the [European Union Public Licence (EUPL-1.2)](https://eupl.eu/1.2/en).
 
 ## Packages
 
-| Repository | What it provides |
-| --- | --- |
-| [LyraEuropa.Blazor](https://github.com/LyraEuropa/LyraEuropa.Blazor) | Blazor UI components and design primitives |
-| [LyraEuropa.Diagnostics](https://github.com/LyraEuropa/LyraEuropa.Diagnostics) | Diagnostics, health, observability and bug reporting helpers |
-| [LyraEuropa.Identity](https://github.com/LyraEuropa/LyraEuropa.Identity) | Authentication and identity UI and services |
-| [LyraEuropa.Mail](https://github.com/LyraEuropa/LyraEuropa.Mail) | SMTP mail sending with typed results, retries, connection test and health check |
-| [LyraEuropa.Installer](https://github.com/LyraEuropa/LyraEuropa.Installer) | Installer and setup packaging (MSI and setup executables) for desktop applications |
-| [LyraEuropa.Documents](https://github.com/LyraEuropa/LyraEuropa.Documents) | Document generation and conversion (Word, Excel, PDF, Markdown, CSV) |
+| Repository | What it provides | NuGet |
+| --- | --- | --- |
+| [LyraEuropa.Identity](https://github.com/LyraEuropa/LyraEuropa.Identity) | Accounts, sign-in, sessions, two-factor sign-in, optional organizations, roles and resource permissions for ASP.NET Core and Blazor WebAssembly | [LyraEuropa.Identity](https://www.nuget.org/packages/LyraEuropa.Identity) |
+| [LyraEuropa.Mail](https://github.com/LyraEuropa/LyraEuropa.Mail) | SMTP sending with a typed result for every message, bounded retries, a connection test and a health check | [LyraEuropa.Mail](https://www.nuget.org/packages/LyraEuropa.Mail) |
+| [LyraEuropa.Documents](https://github.com/LyraEuropa/LyraEuropa.Documents) | Create, edit, convert and read Word, Excel, PDF, Markdown and CSV documents | [LyraEuropa.Documents](https://www.nuget.org/packages/LyraEuropa.Documents) |
+| [LyraEuropa.Installer](https://github.com/LyraEuropa/LyraEuropa.Installer) | Builds MSI packages and setup executables for desktop applications from a published folder and a JSON product description | [LyraEuropa.Installer](https://www.nuget.org/packages/LyraEuropa.Installer) |
+| [LyraEuropa.Diagnostics](https://github.com/LyraEuropa/LyraEuropa.Diagnostics) | A request performance page, an application logs page, bug reports and remote assistance for ASP.NET Core applications | [LyraEuropa.Diagnostics](https://www.nuget.org/packages/LyraEuropa.Diagnostics) |
+| [LyraEuropa.Blazor](https://github.com/LyraEuropa/LyraEuropa.Blazor) | Blazor UI components; this repository is not populated yet | not published yet |
 
 ## Applications
 
 | Repository | What it is |
 | --- | --- |
-| [Aetheus](https://github.com/LyraEuropa/Aetheus) | Self-hosted infrastructure management and CI/CD platform |
-| [FireHistory](https://github.com/LyraEuropa/FireHistory) | Firefox extension to browse and search the full browsing history |
+| [Aetheus](https://github.com/LyraEuropa/Aetheus) | Self-hosted infrastructure and CI/CD platform: a central server, agents on your own machines and a web dashboard |
+| [FireHistory](https://github.com/LyraEuropa/FireHistory) | Firefox extension that shows the whole browsing history in a full-tab page, with full-text search, a timeline and multi-selection deletion |
 
 ## Contributing
 
